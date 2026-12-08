@@ -1,1 +1,123 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>KelolaKos: Aplikasi Manajemen Kos</title>
+  <meta name="description" content="Denah kamar, data penghuni, tagihan bulanan dengan denda otomatis, pengingat WhatsApp, dan laporan laba kos dalam satu aplikasi web.">
+  <meta property="og:title" content="KelolaKos: kelola kos tanpa buku catatan">
+  <meta property="og:description" content="Tagihan otomatis, pengingat WhatsApp, pengeluaran, dan laba bersih per bulan.">
+  <meta name="theme-color" content="#0f766e">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../_shared/base.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <nav class="nav">
+    <div class="container">
+      <a class="logo" href="./"><span class="logo-mark" data-icon="building"></span>KelolaKos</a>
+      <div class="nav-links">
+        <a href="#fitur">Fitur</a>
+        <a href="#harga">Harga</a>
+        <a class="nav-pc" href="#faq">FAQ</a>
+        <a class="btn btn-primary btn-sm" href="app.html" data-track="nav">Coba gratis</a>
+      </div>
+    </div>
+  </nav>
 
+  <header class="hero">
+    <div class="container hero-grid">
+      <div>
+        <span class="eyebrow">Untuk pemilik dan pengelola kos</span>
+        <h1>Semua kamar, tagihan, dan laba kos <span>dalam satu layar.</span></h1>
+        <p class="lead">Lihat kamar kosong dan penghuni telat bayar dari denah berwarna. Tagihan bulanan dibuat otomatis lengkap dengan denda, pengingat terkirim lewat WhatsApp, dan laba bersih terhitung sendiri.</p>
+        <div class="btn-row">
+          <a class="btn btn-primary btn-lg" href="app.html" data-track="hero">Mulai gratis, 5 kamar</a>
+          <a class="btn btn-ghost btn-lg" href="#fitur">Lihat fitur</a>
+        </div>
+        <p class="small muted" style="margin-top:14px">Tanpa instal. Bisa dibuka di HP, tablet, dan laptop.</p>
+      </div>
+      <div class="mock glass" aria-hidden="true">
+        <div class="mock-kpis"><div><span class="small muted">Okupansi</span><b>87%</b></div><div><span class="small muted">Laba Desember</span><b>Rp9,2 jt</b></div></div>
+        <div class="floor">
+          <div class="tile full"><b>A1</b><small>Rina</small></div><div class="tile full"><b>A2</b><small>Dimas</small></div><div class="tile late"><b>A3</b><small>Telat 6 hr</small></div><div class="tile full"><b>A4</b><small>Salsa</small></div><div class="tile"><b>A5</b><small>Kosong</small></div>
+          <div class="tile full"><b>B1</b><small>Yoga</small></div><div class="tile soon"><b>B2</b><small>Kontrak habis</small></div><div class="tile full"><b>B3</b><small>Ayu</small></div><div class="tile full"><b>B4</b><small>Fikri</small></div><div class="tile full"><b>B5</b><small>Nadia</small></div>
+          <div class="tile full"><b>C1</b><small>Bima</small></div><div class="tile full"><b>C2</b><small>Sinta</small></div><div class="tile"><b>C3</b><small>Kosong</small></div><div class="tile full"><b>C4</b><small>Raka</small></div><div class="tile full"><b>C5</b><small>Dewi</small></div>
+        </div>
+        <div class="legend" style="margin-top:12px"><span><i style="background:var(--t-full)"></i>Terisi</span><span><i style="background:var(--t-late)"></i>Telat bayar</span><span><i style="background:var(--t-soon)"></i>Kontrak habis</span><span><i style="background:var(--t-empty)"></i>Kosong</span></div>
+      </div>
+    </div>
+  </header>
+
+  <section class="section">
+    <div class="container">
+      <div class="section-head"><span class="eyebrow">Sebelum dan sesudah</span><h2>Tinggalkan buku catatan dan rekap manual</h2></div>
+      <div class="compare">
+        <div class="card bad-col"><h3>Cara lama</h3><ul class="check-list"><li><span data-icon="x"></span>Mencocokkan transfer satu per satu dengan buku</li><li><span data-icon="x"></span>Menagih lewat chat, lupa siapa yang sudah ditagih</li><li><span data-icon="x"></span>Tidak tahu kontrak siapa yang segera habis</li><li><span data-icon="x"></span>Laba bersih baru ketahuan di akhir tahun</li></ul></div>
+        <div class="card"><h3>Dengan KelolaKos</h3><ul class="check-list"><li><span data-icon="check"></span>Status bayar setiap kamar terlihat di denah</li><li><span data-icon="check"></span>Pengingat dan kuitansi WhatsApp siap kirim</li><li><span data-icon="check"></span>Peringatan kontrak habis 30 hari sebelumnya</li><li><span data-icon="check"></span>Pemasukan, pengeluaran, dan laba per bulan</li></ul></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section alt" id="fitur">
+    <div class="container">
+      <div class="section-head"><span class="eyebrow">Fitur</span><h2>Dibuat untuk cara kerja pemilik kos</h2></div>
+      <div class="feat">
+        <div class="card"><span data-icon="grid"></span><h3>Denah kamar berwarna</h3><p>Kamar kosong, terisi, telat bayar, dan kontrak hampir habis terlihat sekilas.</p></div>
+        <div class="card"><span data-icon="receipt"></span><h3>Tagihan dan denda otomatis</h3><p>Satu klik membuat tagihan semua penghuni. Denda harian dihitung sendiri setelah jatuh tempo.</p></div>
+        <div class="card"><span data-icon="chat"></span><h3>Pengingat WhatsApp</h3><p>Pesan tagihan dan kuitansi berisi nominal, rekening, dan periode. Tinggal kirim.</p></div>
+        <div class="card"><span data-icon="users"></span><h3>Data penghuni lengkap</h3><p>Kontak darurat, tanggal masuk, kontrak, dan deposit tersimpan rapi.</p></div>
+        <div class="card"><span data-icon="wallet"></span><h3>Pengeluaran dan laba</h3><p>Catat listrik, air, perbaikan, dan gaji penjaga. Laba bersih per bulan muncul otomatis.</p></div>
+        <div class="card"><span data-icon="download"></span><h3>Laporan dan cadangan</h3><p>Unduh laporan tahunan untuk pajak, dan cadangkan data kapan saja.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="harga">
+    <div class="container">
+      <div class="section-head"><span class="eyebrow">Harga</span><h2>Bayar sesuai jumlah kamar</h2><p class="muted">Semua paket berbayar bisa dicoba gratis <span data-trial>14</span> hari.</p></div>
+      <div class="plans">
+        <div class="card plan"><h3>Gratis</h3><div class="price">Rp0</div><p class="muted small">Untuk kos kecil.</p><ul class="check-list"><li><span data-icon="check"></span>Sampai <span data-gratis>5</span> kamar</li><li><span data-icon="check"></span>Tagihan, denda, pengingat WA</li><li><span data-icon="check"></span>Pengeluaran dan laba</li></ul><a class="btn btn-ghost btn-block" href="app.html" data-track="plan-free">Mulai gratis</a></div>
+        <div class="card plan featured"><span class="badge" style="align-self:flex-start">Paling dipilih</span><h3 style="margin-top:10px">Pro</h3><div class="price"><span data-per>Rp5.000</span><small>/kamar/bulan</small></div><p class="muted small">Minimal <span data-min>Rp25.000</span> per bulan.</p>
+          <ul class="check-list"><li><span data-icon="check"></span>Kamar tanpa batas</li><li><span data-icon="check"></span>Pengingat massal semua penunggak</li><li><span data-icon="check"></span>Unduh laporan CSV untuk pajak</li></ul>
+          <div class="calc-inline"><label for="calc-kamar" class="small" style="font-weight:700">Jumlah kamar</label><input id="calc-kamar" data-type="int" min="1" max="500" value="20"><b id="calc-out">Rp100.000/bulan</b></div>
+          <a class="btn btn-primary btn-block" style="margin-top:14px" href="app.html#pengaturan" data-track="plan-pro">Coba Pro gratis</a></div>
+        <div class="card plan"><h3>Juragan</h3><div class="price"><span data-jur>Rp149.000</span><small>/bulan</small></div><p class="muted small">Untuk beberapa kos, dibantu tim.</p><ul class="check-list"><li><span data-icon="check"></span>Semua fitur Pro</li><li><span data-icon="check"></span>Input data awal dikerjakan tim</li><li><span data-icon="check"></span>Laporan bulanan via WhatsApp</li></ul><button class="btn btn-ghost btn-block" data-wa="Halo KelolaKos, saya tertarik paket Juragan untuk kos saya." data-event="InitiateCheckout" data-cta="plan-juragan">Tanya via WhatsApp</button></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section alt" id="faq">
+    <div class="container">
+      <div class="section-head"><span class="eyebrow">FAQ</span><h2>Pertanyaan yang sering muncul</h2></div>
+      <div class="faq">
+        <details><summary>Apakah penghuni perlu memasang aplikasi?</summary><div>Tidak. Penghuni hanya menerima pesan tagihan dan kuitansi lewat WhatsApp biasa.</div></details>
+        <details><summary>Bagaimana denda keterlambatan dihitung?</summary><div>Isi denda per hari di pengaturan. Setelah lewat tanggal jatuh tempo, denda bertambah setiap hari sampai tagihan lunas.</div></details>
+        <details><summary>Data kos disimpan di mana?</summary><div>Pada versi uji coba, data tersimpan di browser perangkatmu. Unduh cadangan secara berkala dan pulihkan di perangkat lain bila perlu.</div></details>
+        <details><summary>Bagaimana cara membayar paket Pro?</summary><div>Aktifkan uji coba dari menu Pengaturan, lalu ajukan berlangganan lewat WhatsApp. Pembayaran bisa transfer atau e-wallet.</div></details>
+      </div>
+    </div>
+  </section>
+
+  <section class="section"><div class="container"><div class="cta-band"><h2>Tagihan bulan depan, biar KelolaKos yang ingat</h2><p>Siapkan kos dan kamar dalam lima menit.</p><a class="btn btn-lg" href="app.html" data-track="footer">Mulai gratis</a></div></div></section>
+  <footer class="footer"><div class="container"><span>© <span data-year></span> KelolaKos · Kelompok 7 Lab Pemrograman</span><a href="../../">Produk lainnya</a></div></footer>
+  <script src="config.js"></script>
+  <script src="../_shared/kit.js"></script>
+  <script>
+    document.addEventListener("DOMContentLoaded", function () {
+      var C = window.CONFIG || {}, P = C.paket || { gratisKamar: 5, pro: { perKamar: 5000, minimum: 25000 }, juragan: { harga: 149000 } };
+      Kit.$$("[data-trial]").forEach(function (e) { e.textContent = C.trialHari || 14; });
+      Kit.$$("[data-gratis]").forEach(function (e) { e.textContent = P.gratisKamar; });
+      Kit.$$("[data-per]").forEach(function (e) { e.textContent = Kit.rp(P.pro.perKamar); });
+      Kit.$$("[data-min]").forEach(function (e) { e.textContent = Kit.rp(P.pro.minimum); });
+      Kit.$$("[data-jur]").forEach(function (e) { e.textContent = Kit.rp(P.juragan.harga); });
+      var inp = Kit.$("#calc-kamar"); Kit.prepFields(inp.parentElement);
+      function calc() { var err = Kit.check(inp); Kit.showError(inp, err); var n = Kit.val(inp) || 0; Kit.$("#calc-out").textContent = err ? "—" : Kit.rp(Math.max(P.pro.minimum, n * P.pro.perKamar)) + "/bulan"; }
+      inp.addEventListener("input", calc); calc();
+      Kit.$$("[data-track]").forEach(function (a) { a.addEventListener("click", function () { Kit.track("ClickCTA", { cta: a.dataset.track }); }); });
+    });
+  </script>
+</body>
+</html>
