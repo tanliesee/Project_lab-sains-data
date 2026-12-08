@@ -26,5 +26,5 @@ Project ini dikembangkan sebagai bagian dari tugas mata kuliah Lab Sains Data de
 
 Dokumentasi lengkap pengerjaan project dapat diakses melalui tautan berikut:
 
-- Google Docs:(https://docs.google.com/document/d/1-_4c8GK_FcEv1UMugTvRysjmPYKlrj-YpXLXQPvDFLI/edit?usp=sharing)
+- Google Docs:(https://docs.google.com/document/d/1wFKAErHiS3noagY1NIeC2BowavezCyjSqeshKoAF1dw/edit?usp=sharing)
 
