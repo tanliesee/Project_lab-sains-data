@@ -1,1 +1,43 @@
-
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>KelolaKos: Dasbor</title>
+  <meta name="robots" content="noindex">
+  <meta name="theme-color" content="#0f766e">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../_shared/base.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="app">
+  <div id="setup" class="setup hidden"></div>
+  <div id="shell" class="shell hidden">
+    <aside class="side" aria-label="Navigasi utama">
+      <a class="side-brand" href="./"><span class="logo-mark" data-icon="building"></span><span class="brand-name">KelolaKos</span></a>
+      <nav class="side-nav">
+        <button class="nav-item" data-view="ringkasan" data-icon="home"><span>Ringkasan</span></button>
+        <button class="nav-item" data-view="kamar" data-icon="grid"><span>Kamar</span></button>
+        <button class="nav-item" data-view="tagihan" data-icon="receipt"><span>Tagihan</span><b class="dot hidden" id="dot-tagihan"></b></button>
+        <button class="nav-item" data-view="keuangan" data-icon="wallet"><span>Keuangan</span></button>
+        <button class="nav-item" data-view="penghuni" data-icon="users"><span>Penghuni</span></button>
+        <button class="nav-item nav-extra" data-view="pengaturan" data-icon="sliders"><span>Pengaturan</span></button>
+      </nav>
+      <div class="side-foot" id="side-foot"></div>
+    </aside>
+    <header class="topbar">
+      <div><h1 id="title">Ringkasan</h1><div class="sub" id="sub"></div></div>
+      <div class="btn-row">
+        <button class="btn btn-ghost btn-sm btn-icon hide-d" data-view="pengaturan" data-icon="sliders"><span class="sr-only">Pengaturan</span></button>
+        <button class="btn btn-primary btn-sm" id="btn-add" data-icon="plus"><span class="hide-m">Penghuni</span><span class="sr-only">Tambah penghuni</span></button>
+      </div>
+    </header>
+    <main class="main" id="view"></main>
+  </div>
+  <script src="config.js"></script>
+  <script src="../_shared/kit.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
