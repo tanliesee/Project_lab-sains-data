@@ -28,15 +28,10 @@ Ke-50 masalah dinilai dengan lima kriteria (solusi produk, kemauan membayar, rua
 
 Setelah diskusi, setiap anggota mengusulkan satu ide, dan lima produk berikut dipilih untuk Tahap 3:
 
-| No | Produk pilihan kelompok | Skor (dari 25) |
+| No | Produk pilihan kelompok | Skor (dari 100) |
 |---|---|---|
-| 33 | Bank responden skripsi | 21 |
-| 45 | Manajemen kos untuk pemilik | 20 |
-| 1 | Visibilitas digital UMKM | 19 |
-| 7 | Form pre-order dan rekap pesanan | 19 |
-| 46 | Langganan laundry dan bersih kamar kos | 17 |
-
-Langganan laundry dan bersih kamar berskor 17 karena butuh mitra laundry dan petugas kebersihan di lapangan, tetapi dipilih karena pendapatannya berulang setiap minggu. Sewa barang antarwarga dan mahasiswa (no. 31, skor 18) menjadi cadangan pertama.
+| 1 | Manajemen kos untuk pemilik | 92 |
+| 10 | Webiste pencari barang hilang | 92 |
 
 Rincian skor, pesaing, dan rencana validasi ada di tab "Tahap 2" pada Google Docs.
 
