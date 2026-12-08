@@ -35,21 +35,15 @@ Setelah diskusi, setiap anggota mengusulkan satu ide, dan lima produk berikut di
 
 Rincian skor, pesaing, dan rencana validasi ada di tab "Tahap 2" pada Google Docs.
 
-## Tahap 3: Lima Produk
+## Tahap 3: dua Produk
 
-Kelima produk dibuat sebagai website statis (HTML, CSS, JavaScript) dengan tata letak berbeda untuk HP, tablet/iPad, dan PC. Setiap produk punya halaman landing untuk pemasaran, aplikasi versi uji coba (MVP), validasi isian yang ketat, dan paket berbayar. Tampilan tiap produk dibuat unik sesuai bidangnya.
+kedua produk dibuat sebagai website statis (HTML, CSS, JavaScript) dengan tata letak berbeda untuk HP, tablet/iPad, dan PC. Setiap produk punya halaman landing untuk pemasaran, aplikasi versi uji coba (MVP), validasi isian yang ketat, dan paket berbayar. Tampilan tiap produk dibuat unik sesuai bidangnya.
 
-Halaman utama semua produk: **https://abrarmf.github.io/lab-pemro-kelompok7/** (aktif setelah GitHub Pages dinyalakan).
 
 | Produk | Masalah | Fitur utama | Website |
 |---|---|---|---|
-| Responin | Bank responden skripsi (no. 33) | Profil responden, survei sesuai kriteria dengan uji perhatian dan kode penyelesaian, level poin, pasang survei 4 langkah dengan kalkulator harga, pantau target | [Buka](https://abrarmf.github.io/lab-pemro-kelompok7/products/responin/) |
+| Find-Back | Webiste pencari barang hilang (no. 10) | Profil responden, survei sesuai kriteria dengan uji pencarian dan ketemuan, pantau target | [Buka](https://landing-page-saas-ckj.pages.dev/haan0704/) |
 | KelolaKos | Manajemen kos (no. 45) | Denah kamar berwarna, penghuni dengan kontrak dan deposit, tagihan dengan denda harian, pembayaran bertahap, pengeluaran dan laba bersih, paket Pro per kamar | [Buka](https://abrarmf.github.io/lab-pemro-kelompok7/products/kelolakos/) |
-| Tampilin | Visibilitas digital UMKM (no. 1) | Cek skor 11 pertanyaan, rencana "langkah berikutnya" dengan teks siap tempel, kalender konten, balas dan minta ulasan, caption promo, halaman link, pantau hasil, layanan dibantu tim | [Buka](https://abrarmf.github.io/lab-pemro-kelompok7/products/tampilin/) |
-| PesanDulu | Pre-order katering dan PO (no. 7) | Batch PO dengan kuota, tanggal tutup, dan DP; link pesanan dengan ongkir per area; impor dari chat; pembayaran DP/lunas; daftar masak; rute antar; data pelanggan; paket Pro | [Buka](https://abrarmf.github.io/lab-pemro-kelompok7/products/pesandulu/) |
-| BeresKos | Laundry dan bersih kamar kos (no. 46) | Paket Hemat/Reguler/Plus, jadwal mingguan, catat berat cucian, tambahan setrika dan ekspres, tagihan mingguan, lewati minggu, kumpulkan kamar segedung dengan kode undangan | [Buka](https://abrarmf.github.io/lab-pemro-kelompok7/products/bereskos/) |
-
-Sebelum Tahap 4, isi nomor WhatsApp tim, Meta Pixel, dan Google Analytics di `config.js` tiap produk. Panduannya ada di [products/README.md](products/README.md).
 
 ## 📁 Project Documentation
 
