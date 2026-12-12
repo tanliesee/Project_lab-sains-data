@@ -43,7 +43,7 @@ kedua produk dibuat sebagai website statis (HTML, CSS, JavaScript) dengan tata l
 | Produk | Masalah | Fitur utama | Website |
 |---|---|---|---|
 | Find-Back | Webiste pencari barang hilang (no. 10) | Profil responden, survei sesuai kriteria dengan uji pencarian dan ketemuan, pantau target | [Buka](https://landing-page-saas-ckj.pages.dev/haan0704/) |
-| KelolaKos | Manajemen kos (no. 45) | Denah kamar berwarna, penghuni dengan kontrak dan deposit, tagihan dengan denda harian, pembayaran bertahap, pengeluaran dan laba bersih, paket Pro per kamar | [Buka](https://abrarmf.github.io/lab-pemro-kelompok7/products/kelolakos/) |
+| KelolaKos | Manajemen kos (no. 1) | Denah kamar berwarna, penghuni dengan kontrak dan deposit, tagihan dengan denda harian, pembayaran bertahap, pengeluaran dan laba bersih, paket Pro per kamar | [Buka](https://abrarmf.github.io/lab-pemro-kelompok7/products/kelolakos/) |
 
 ## 📁 Project Documentation
 
