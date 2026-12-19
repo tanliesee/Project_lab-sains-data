@@ -111,7 +111,7 @@ kedua produk dibuat sebagai website statis (HTML, CSS, JavaScript) dengan tata l
   Terima kasih, Kak!
 </blockquote>
 <p>
-  🔗 <a href="https://abrarmf.github.io/lab-pemro-kelompok7/products/kelolakos/">Kunjungi Website KelolaKos</a>
+  🔗 <a href="https://sites.google.com/view/kelolakos-labsains/halaman-muka">Kunjungi Website KelolaKos</a>
 </p>
 
 <h4>2. Find-Back</h4>
@@ -262,7 +262,7 @@ kedua produk dibuat sebagai website statis (HTML, CSS, JavaScript) dengan tata l
 </p>
 
 <p>
-  <a href="https://abrarmf.github.io/lab-pemro-kelompok7/products/kelolakos/">Kunjungi Website KelolaKos</a>
+  <a href="https://sites.google.com/view/kelolakos-labsains/halaman-muka">Kunjungi Website KelolaKos</a>
 </p>
 
 <h3>📊 Evaluasi Pemasaran</h3>
