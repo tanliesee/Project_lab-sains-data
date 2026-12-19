@@ -212,7 +212,7 @@ kedua produk dibuat sebagai website statis (HTML, CSS, JavaScript) dengan tata l
 
 <h3>📁 Dokumentasi dan Evaluasi</h3>
 <p>
-  Data respons disimpan dalam Google Sheets dan digunakan sebagai dasar penyusunan analisis pemasaran. Dokumentasi pelaksanaan dapat dilengkapi dengan bukti komunikasi WhatsApp yang telah disamarkan untuk menjaga privasi responden.
+  Data respons disimpan dalam Google Sheets dan digunakan sebagai dasar penyusunan analisis pemasaran. Dokumentasi pelaksanaan: https://docs.google.com/spreadsheets/d/1D2WhQy9b7_Zjpvq4uatc1Y3ThKHwge5QiAqrB422Xs8/edit?usp=sharing
 </p>
 
 
