@@ -210,6 +210,67 @@ kedua produk dibuat sebagai website statis (HTML, CSS, JavaScript) dengan tata l
   Karena pemasaran pada tahap ini dilakukan secara organik melalui WhatsApp tanpa biaya iklan, Return on Ad Spend (ROAS) tidak digunakan sebagai indikator. Penentuan produk unggulan didasarkan pada hasil validasi pasar yang diperoleh dari komunikasi dengan calon pengguna.
 </p>
 
+<h2>🏆 Tahap 5: Winning Product – KelolaKos</h2>
+
+<p>
+  Berdasarkan hasil evaluasi pemasaran dan validasi minat calon pengguna, KelolaKos ditetapkan sebagai produk yang dipilih untuk dikembangkan lebih lanjut sebagai <em>winning product</em> dalam proyek Lab Sains Data Kelompok 13.
+</p>
+
+<h3>🎬 Video Pemasaran KelolaKos</h3>
+
+<p>
+  Sebagai bentuk pengembangan strategi pemasaran, KelolaKos dipromosikan melalui konten video yang dirancang untuk memperkenalkan permasalahan pengelolaan kos serta solusi yang ditawarkan oleh platform KelolaKos.
+</p>
+
+<p>
+  Video pemasaran ini dipublikasikan melalui platform Threads sebagai media promosi digital untuk menjangkau calon pengguna, khususnya pemilik dan pengelola rumah kos.
+</p>
+
+<h3>📱 Media Publikasi</h3>
+
+<table>
+  <tr>
+    <th>Informasi</th>
+    <th>Keterangan</th>
+  </tr>
+  <tr>
+    <td>Produk</td>
+    <td>KelolaKos</td>
+  </tr>
+  <tr>
+    <td>Jenis Konten</td>
+    <td>Video promosi produk</td>
+  </tr>
+  <tr>
+    <td>Platform Publikasi</td>
+    <td>Threads</td>
+  </tr>
+  <tr>
+    <td>Target Audiens</td>
+    <td>Pemilik dan pengelola rumah kos</td>
+  </tr>
+  <tr>
+    <td>Tujuan</td>
+    <td>Meningkatkan awareness dan memperkenalkan solusi KelolaKos kepada calon pengguna.</td>
+  </tr>
+</table>
+
+<h3>🔗 Link Publikasi</h3>
+
+<p>
+  <a href="MASUKKAN_LINK_THREADS_DI_SINI">Lihat Video Promosi KelolaKos di Threads</a>
+</p>
+
+<p>
+  <a href="https://abrarmf.github.io/lab-pemro-kelompok7/products/kelolakos/">Kunjungi Website KelolaKos</a>
+</p>
+
+<h3>📊 Evaluasi Pemasaran</h3>
+
+<p>
+  Evaluasi pemasaran dilakukan dengan memperhatikan respons audiens terhadap konten video, seperti jumlah tayangan, likes, balasan, repost, dan interaksi lainnya yang tersedia pada Threads. Hasil evaluasi tersebut dapat digunakan untuk mengetahui jangkauan promosi serta potensi ketertarikan audiens terhadap KelolaKos.
+</p>
+
 <h3>📁 Dokumentasi dan Evaluasi</h3>
 <p>
   Data respons disimpan dalam Google Sheets dan digunakan sebagai dasar penyusunan analisis pemasaran. Dokumentasi pelaksanaan: https://docs.google.com/spreadsheets/d/1D2WhQy9b7_Zjpvq4uatc1Y3ThKHwge5QiAqrB422Xs8/edit?usp=sharing
