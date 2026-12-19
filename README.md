@@ -214,7 +214,5 @@ kedua produk dibuat sebagai website statis (HTML, CSS, JavaScript) dengan tata l
 <p>
   Data respons disimpan dalam Google Sheets dan digunakan sebagai dasar penyusunan analisis pemasaran. Dokumentasi pelaksanaan: https://docs.google.com/spreadsheets/d/1D2WhQy9b7_Zjpvq4uatc1Y3ThKHwge5QiAqrB422Xs8/edit?usp=sharing
 </p>
-Dokumentasi lengkap pengerjaan project dapat diakses melalui tautan berikut:
-
-- Google Docs:(https://docs.google.com/document/d/1wFKAErHiS3noagY1NIeC2BowavezCyjSqeshKoAF1dw/edit?usp=sharing)
+Dokumentasi lengkap pengerjaan project dapat diakses melalui tautan berikut: Google Docs:(https://docs.google.com/document/d/1wFKAErHiS3noagY1NIeC2BowavezCyjSqeshKoAF1dw/edit?usp=sharing)
 
